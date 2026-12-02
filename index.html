@@ -1,0 +1,2205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Chauhan | Premium Refurbished Car Stereos for Your Next Drive</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#050D1A',
+                            900: '#0A192F',
+                            800: '#0F294A',
+                            700: '#1D3557',
+                        },
+                        brand: {
+                            blue: '#1D4ED8',
+                            light: '#3B82F6',
+                            cyan: '#0EA5E9',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar & Smooth Transitions */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A192F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1D4ED8;
+            border-radius: 4px;
+        }
+        .hero-slide {
+            transition: opacity 0.7s ease-in-out, transform 0.7s ease-in-out;
+        }
+        .fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-700 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-navy-950 text-white text-xs sm:text-sm py-2 px-4 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                <span class="font-medium tracking-wide">40-Point Lab Certified Refurbished Head Units • 12-Month Hardware Assurance</span>
+            </div>
+            <div class="text-slate-300 flex items-center gap-4">
+                <span><i class="fa-solid fa-truck-fast text-sky-400 mr-1.5"></i>Free Insured Express Shipping Across India</span>
+                <span class="hidden md:inline">|</span>
+                <a href="mailto:harshchauhang2000@gmail.com" class="hidden md:inline hover:text-sky-400 transition"><i class="fa-solid fa-envelope mr-1"></i>harshchauhang2000@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Header Navigation -->
+    <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md text-white shadow-xl border-b border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <button onclick="navigateTo('home')" class="flex items-center gap-3 text-left group focus:outline-none">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-blue-600 to-sky-400 flex items-center justify-center shadow-lg shadow-blue-900/50 group-hover:scale-105 transition">
+                        <i class="fa-solid fa-wave-square text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-lg sm:text-xl font-extrabold tracking-tight text-white leading-none">HARSH CHAUHAN</span>
+                        <span class="block text-[11px] font-semibold tracking-widest text-sky-400 uppercase mt-1">Certified Car Audio</span>
+                    </div>
+                </button>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden xl:flex items-center space-x-1" id="desktop-nav">
+                    <button onclick="navigateTo('home')" data-nav="home" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-white bg-navy-800 transition">Home</button>
+                    <button onclick="navigateTo('plans')" data-nav="plans" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-navy-800/70 transition">Plans</button>
+                    <button onclick="navigateTo('channels')" data-nav="channels" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-navy-800/70 transition">Channels</button>
+                    <button onclick="navigateTo('how-it-works')" data-nav="how-it-works" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-navy-800/70 transition">How It Works</button>
+                    <button onclick="navigateTo('help-center')" data-nav="help-center" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-navy-800/70 transition">Help Center</button>
+                    <button onclick="navigateTo('guides')" data-nav="guides" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-navy-800/70 transition">Guides</button>
+                    <button onclick="navigateTo('shop')" data-nav="shop" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:text-white hover:bg-navy-800/70 transition">Shop</button>
+                </nav>
+
+                <!-- Right Actions: Account, Cart, Contact Button -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="navigateTo('account')" data-nav="account" class="nav-btn flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:text-white hover:bg-navy-800 transition" title="Customer Account">
+                        <i class="fa-regular fa-user text-sky-400"></i>
+                        <span class="hidden sm:inline">Account</span>
+                    </button>
+
+                    <!-- Cart Trigger -->
+                    <button onclick="toggleCart(true)" class="relative flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium bg-navy-800 hover:bg-navy-700 text-white border border-slate-700/80 transition" aria-label="Open Cart">
+                        <i class="fa-solid fa-cart-shopping text-sky-400"></i>
+                        <span class="hidden sm:inline">Cart</span>
+                        <span id="cart-badge" class="inline-flex items-center justify-center px-2 py-0.5 text-xs font-bold leading-none text-white bg-blue-600 rounded-full">0</span>
+                    </button>
+
+                    <!-- Prominent Contact Button -->
+                    <button onclick="navigateTo('contact')" class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-600/30 transition transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>Contact</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileMenu()" class="xl:hidden p-2.5 rounded-lg bg-navy-800 text-slate-200 hover:text-white focus:outline-none" aria-label="Toggle Menu">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-navy-900 border-t border-navy-800 px-4 pt-3 pb-5 space-y-1.5 shadow-2xl">
+            <button onclick="navigateTo('home'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-white hover:bg-navy-800">Home</button>
+            <button onclick="navigateTo('plans'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Plans</button>
+            <button onclick="navigateTo('channels'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Channels</button>
+            <button onclick="navigateTo('how-it-works'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-navy-800 hover:text-white">How It Works</button>
+            <button onclick="navigateTo('help-center'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Help Center</button>
+            <button onclick="navigateTo('guides'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Guides</button>
+            <button onclick="navigateTo('shop'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Shop</button>
+            <button onclick="navigateTo('account'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-lg text-base font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Account</button>
+            <div class="pt-2">
+                <button onclick="navigateTo('contact'); toggleMobileMenu()" class="w-full py-3 rounded-xl text-center font-semibold bg-blue-600 text-white shadow-md">Contact Us</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER (Dynamic SPA Views) -->
+    <main class="flex-grow">
+
+        <!-- ========================================================= -->
+        <!-- VIEW 1: LENGTHY, RICH FRONT PAGE (HOME)                   -->
+        <!-- ========================================================= -->
+        <div id="view-home" class="page-view fade-in">
+
+            <!-- 1. FULL-WIDTH INTERACTIVE HERO IMAGE SLIDER -->
+            <section class="relative w-full h-[580px] sm:h-[640px] lg:h-[700px] bg-navy-950 overflow-hidden">
+                <div id="hero-slides" class="relative w-full h-full">
+                    <!-- Slide 1 -->
+                    <div class="hero-slide absolute inset-0 opacity-100 z-10" data-slide="0">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80"
+                             onerror="this.src='https://placehold.co/1920x800/0A192F/FFFFFF?text=Alpine+%26+Sony+Refurbished+Car+Stereos'"
+                             alt="Luxury Car Interior Dashboard Audio" class="w-full h-full object-cover object-center">
+                        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-900/80 to-navy-900/30"></div>
+                        <div class="absolute inset-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
+                            <div class="max-w-2xl text-white space-y-6">
+                                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-blue-600/30 text-sky-300 border border-sky-400/30">
+                                    <i class="fa-solid fa-certificate text-sky-400"></i> Grade-A Certified Refurbished Audio
+                                </span>
+                                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                                    Premium refurbished car stereos for your next drive
+                                </h1>
+                                <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+                                    Upgrade your cabin with lab-tested Alpine Halo &amp; Sony XAV wireless Apple CarPlay and Android Auto head units. Save up to 40% with free insured shipping across India.
+                                </p>
+                                <div class="flex flex-wrap items-center gap-4 pt-2">
+                                    <button onclick="scrollToFeatured()" class="px-7 py-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm sm:text-base shadow-xl shadow-blue-600/30 transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                                        <span>Shop Refurbished Stereos</span>
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </button>
+                                    <button onclick="navigateTo('how-it-works')" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold text-sm sm:text-base border border-white/25 transition">
+                                        How It Works
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="hero-slide absolute inset-0 opacity-0 z-0 pointer-events-none" data-slide="1">
+                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1920&q=80"
+                             onerror="this.src='https://placehold.co/1920x800/0F294A/FFFFFF?text=Alpine+Halo9+%26+Halo11+Floating+Displays'"
+                             alt="Modern Car Infotainment Screen" class="w-full h-full object-cover object-center">
+                        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-900/80 to-navy-900/30"></div>
+                        <div class="absolute inset-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
+                            <div class="max-w-2xl text-white space-y-6">
+                                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-sky-500/20 text-sky-300 border border-sky-400/30">
+                                    <i class="fa-solid fa-display text-sky-400"></i> Floating HD Touchscreens
+                                </span>
+                                <h2 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                                    Alpine Halo9 &amp; Halo11 Flagship Receivers
+                                </h2>
+                                <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+                                    Experience Hi-Res Audio playback, capacitive WXGA anti-glare displays, and zero-lag wireless smartphone mirroring—inspected in our North East Delhi lab.
+                                </p>
+                                <div class="flex flex-wrap items-center gap-4 pt-2">
+                                    <button onclick="navigateTo('shop')" class="px-7 py-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm sm:text-base shadow-xl shadow-blue-600/30 transition">
+                                        Explore Alpine Series
+                                    </button>
+                                    <button onclick="navigateTo('guides')" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold text-sm sm:text-base border border-white/25 transition">
+                                        Fitment &amp; Wiring Guides
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="hero-slide absolute inset-0 opacity-0 z-0 pointer-events-none" data-slide="2">
+                        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1920&q=80"
+                             onerror="this.src='https://placehold.co/1920x800/0A192F/FFFFFF?text=Sony+XAV+Acoustic+Excellence'"
+                             alt="Night Drive Car Cockpit" class="w-full h-full object-cover object-center">
+                        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/95 via-navy-900/80 to-navy-900/30"></div>
+                        <div class="absolute inset-0 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
+                            <div class="max-w-2xl text-white space-y-6">
+                                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+                                    <i class="fa-solid fa-shield-halved text-emerald-400"></i> Complete Plug &amp; Play Kits
+                                </span>
+                                <h2 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                                    Sony XAV-AX6000 &amp; AX5500 Acoustic Clarity
+                                </h2>
+                                <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+                                    Every Sony XAV &amp; Alpine stereo ships in shock-proof foam packaging with original ISO wiring harnesses, external microphone, and 12-month hardware assurance.
+                                </p>
+                                <div class="flex flex-wrap items-center gap-4 pt-2">
+                                    <button onclick="scrollToFeatured()" class="px-7 py-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm sm:text-base shadow-xl shadow-blue-600/30 transition">
+                                        Browse All Models
+                                    </button>
+                                    <button onclick="navigateTo('plans')" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-semibold text-sm sm:text-base border border-white/25 transition">
+                                        View Protection Plans
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-navy-900/70 hover:bg-blue-600 text-white border border-white/20 flex items-center justify-center transition" aria-label="Previous Slide">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-navy-900/70 hover:bg-blue-600 text-white border border-white/20 flex items-center justify-center transition" aria-label="Next Slide">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <!-- Slide Dots -->
+                <div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5">
+                    <button onclick="goToSlide(0)" class="hero-dot w-8 h-2.5 rounded-full bg-blue-500 transition-all" aria-label="Slide 1"></button>
+                    <button onclick="goToSlide(1)" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 2"></button>
+                    <button onclick="goToSlide(2)" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/50 hover:bg-white transition-all" aria-label="Slide 3"></button>
+                </div>
+            </section>
+
+            <!-- 2. TRUST & QUALITY ASSURANCE STRIP -->
+            <section class="bg-navy-900 text-white py-9 border-b border-navy-800">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/70 border border-navy-700/60">
+                            <div class="w-12 h-12 rounded-xl bg-blue-600/20 text-sky-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-sm sm:text-base">Multi-Point Bench Testing</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Oscilloscope-verified MOSFET amps, touch digitizers &amp; Wi-Fi modules</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/70 border border-navy-700/60">
+                            <div class="w-12 h-12 rounded-xl bg-blue-600/20 text-sky-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-plug-circle-check"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-sm sm:text-base">OEM Harness Verification</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Complete ISO wiring loom, GPS antenna &amp; external mic included</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/70 border border-navy-700/60">
+                            <div class="w-12 h-12 rounded-xl bg-blue-600/20 text-sky-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-sm sm:text-base">12-Month Hardware Assurance</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Direct component &amp; display protection backed by Harsh Chauhan</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-navy-800/70 border border-navy-700/60">
+                            <div class="w-12 h-12 rounded-xl bg-blue-600/20 text-sky-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-box-open"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-sm sm:text-base">Insured Transit Packaging</h3>
+                                <p class="text-xs text-slate-300 mt-0.5">Shock-proof foam enclosures dispatched safely nationwide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. FEATURED REFURBISHED DEVICES SECTION -->
+            <section id="featured-devices" class="py-16 sm:py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                        <div>
+                            <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Certified Inventory • Ready to Dispatch</span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Featured Refurbished Devices</h2>
+                            <p class="text-slate-600 mt-2 max-w-2xl">
+                                Handpicked Alpine and Sony digital multimedia receivers restored to factory-fresh acoustic and visual standards.
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="filterFeatured('all')" class="feat-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-900 text-white transition" data-brand="all">All (6)</button>
+                            <button onclick="filterFeatured('Alpine')" class="feat-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-brand="Alpine">Alpine (4)</button>
+                            <button onclick="filterFeatured('Sony')" class="feat-filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-brand="Sony">Sony (2)</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Grid (Populated via JS with the exact 6 models) -->
+                    <div id="featured-products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Cards rendered dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. BRAND COMPARISON & AUDIO ARCHITECTURE SPOTLIGHT -->
+            <section class="py-16 sm:py-24 bg-slate-50 border-y border-slate-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-3xl mx-auto mb-14">
+                        <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Acoustic &amp; Display Engineering</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Alpine Halo &amp; Hi-Res vs. Sony XAV Series</h2>
+                        <p class="text-slate-600 mt-3">Compare our two flagship refurbished lineups to select the ideal display geometry and sound signature for your vehicle.</p>
+                    </div>
+
+                    <!-- Side-by-Side Architecture Highlights -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                        <div class="bg-navy-900 text-white rounded-3xl p-8 shadow-xl border border-navy-800">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-full bg-blue-600/30 text-sky-300 text-xs font-bold uppercase">Alpine Halo &amp; iLX Series</span>
+                                <i class="fa-solid fa-wave-square text-sky-400 text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-extrabold">Floating WXGA Screens &amp; 24-Bit Hi-Res Audio</h3>
+                            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+                                Engineered for audiophiles and SUV/sedan owners wanting expansive 9-inch (iLX-F509) or 11-inch (iLX-F511) floating displays on a universal 1-DIN rear chassis, or flush 7-inch precision (iLX-507 &amp; iLX-W650).
+                            </p>
+                            <ul class="mt-5 space-y-2.5 text-sm text-slate-200">
+                                <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>192kHz / 24-Bit Hi-Res FLAC &amp; WAV lossless playback</li>
+                                <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>13-Band Parametric EQ &amp; 6-Channel Time Correction</li>
+                                <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>4-way adjustable screen tilt, height &amp; depth on Halo units</li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-white text-navy-900 rounded-3xl p-8 shadow-lg border border-slate-200">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase">Sony XAV Acoustic Series</span>
+                                <i class="fa-solid fa-sliders text-blue-700 text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-extrabold">Flush Anti-Glare Bezels &amp; 5V Preamp Dynamics</h3>
+                            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                                Built for drivers who appreciate rapid boot-up times, tactile physical volume keys, Dynamic Stage Organizer (DSO), and ultra-clean 5-volt high-voltage amplifier pre-outs (XAV-AX6000 &amp; XAV-AX5500).
+                            </p>
+                            <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+                                <li><i class="fa-solid fa-check text-blue-700 mr-2"></i>5V High-Voltage RCA Pre-Outs for distortion-free external amps</li>
+                                <li><i class="fa-solid fa-check text-blue-700 mr-2"></i>Dynamic Stage Organizer lifts door-speaker soundstage</li>
+                                <li><i class="fa-solid fa-check text-blue-700 mr-2"></i>LDAC Wireless Audio &amp; Dual USB / USB-C fast charging</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Technical Matrix Table -->
+                    <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+                        <div class="bg-navy-900 px-6 py-5 text-white flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                                <h3 class="font-bold text-lg">Model-by-Model Specification Comparison</h3>
+                                <p class="text-xs text-slate-300">All 6 refurbished models bench-tested in our North East Delhi lab</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-lg bg-blue-600 text-xs font-bold">12-Month Hardware Assurance</span>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse text-sm">
+                                <thead>
+                                    <tr class="bg-slate-100 text-slate-700 text-xs uppercase tracking-wider border-b border-slate-200">
+                                        <th class="py-4 px-5 font-bold">Model</th>
+                                        <th class="py-4 px-5 font-bold">Display Size &amp; Style</th>
+                                        <th class="py-4 px-5 font-bold">Smartphone Projection</th>
+                                        <th class="py-4 px-5 font-bold">Pre-Out Voltage</th>
+                                        <th class="py-4 px-5 font-bold">Price</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200">
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="py-3.5 px-5 font-bold text-navy-900">Alpine iLX-F509</td>
+                                        <td class="py-3.5 px-5 text-slate-600">9" WXGA Floating Halo9</td>
+                                        <td class="py-3.5 px-5 text-slate-600">Wireless CarPlay / Wired Android Auto</td>
+                                        <td class="py-3.5 px-5 font-semibold text-blue-700">4V (6-Ch)</td>
+                                        <td class="py-3.5 px-5 font-extrabold text-navy-900">$849</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="py-3.5 px-5 font-bold text-navy-900">Alpine iLX-F511</td>
+                                        <td class="py-3.5 px-5 text-slate-600">11" WXGA Floating Halo11</td>
+                                        <td class="py-3.5 px-5 text-slate-600">Wireless CarPlay &amp; Android Auto + HDMI</td>
+                                        <td class="py-3.5 px-5 font-semibold text-blue-700">4V (6-Ch)</td>
+                                        <td class="py-3.5 px-5 font-extrabold text-navy-900">$1,099</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="py-3.5 px-5 font-bold text-navy-900">Alpine iLX-507</td>
+                                        <td class="py-3.5 px-5 text-slate-600">7" HD Double-DIN Flush</td>
+                                        <td class="py-3.5 px-5 text-slate-600">Wireless CarPlay &amp; Wireless Android Auto</td>
+                                        <td class="py-3.5 px-5 font-semibold text-blue-700">4V (6-Ch)</td>
+                                        <td class="py-3.5 px-5 font-extrabold text-navy-900">$549</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="py-3.5 px-5 font-bold text-navy-900">Alpine iLX-W650</td>
+                                        <td class="py-3.5 px-5 text-slate-600">7" Shallow-Chassis 2-DIN</td>
+                                        <td class="py-3.5 px-5 text-slate-600">Wired CarPlay &amp; Android Auto</td>
+                                        <td class="py-3.5 px-5 font-semibold text-blue-700">4V (6-Ch)</td>
+                                        <td class="py-3.5 px-5 font-extrabold text-navy-900">$279</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="py-3.5 px-5 font-bold text-navy-900">Sony XAV-AX6000</td>
+                                        <td class="py-3.5 px-5 text-slate-600">6.95" Flush Bezel-Less</td>
+                                        <td class="py-3.5 px-5 text-slate-600">Wireless CarPlay &amp; Android Auto + HDMI</td>
+                                        <td class="py-3.5 px-5 font-semibold text-blue-700">5V (6-Ch)</td>
+                                        <td class="py-3.5 px-5 font-extrabold text-navy-900">$449</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="py-3.5 px-5 font-bold text-navy-900">Sony XAV-AX5500</td>
+                                        <td class="py-3.5 px-5 text-slate-600">6.95" Capacitive Flush</td>
+                                        <td class="py-3.5 px-5 text-slate-600">Wired CarPlay, Android Auto &amp; WebLink</td>
+                                        <td class="py-3.5 px-5 font-semibold text-blue-700">5V (6-Ch)</td>
+                                        <td class="py-3.5 px-5 font-extrabold text-navy-900">$349</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. HOW OUR REFURBISHMENT PROCESS WORKS (4-STEP VISUAL WORKFLOW) -->
+            <section class="py-16 sm:py-24 bg-navy-900 text-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-3xl mx-auto mb-16">
+                        <span class="text-sky-400 font-bold text-xs uppercase tracking-widest">Precision Restoration Pipeline</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">How Our Refurbishment Process Works</h2>
+                        <p class="text-slate-300 mt-3">Every receiver passes through four engineering checkpoints before earning the Harsh Chauhan Certified seal.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Step 1 -->
+                        <div class="relative p-7 rounded-2xl bg-navy-800 border border-navy-700 hover:border-sky-400/50 transition group">
+                            <span class="text-5xl font-black text-navy-700 group-hover:text-blue-600/40 transition absolute top-4 right-5">01</span>
+                            <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mb-6 shadow-lg shadow-blue-600/30">
+                                <i class="fa-solid fa-stethoscope"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Intake &amp; Diagnostics</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Full motherboard inspection, thermal load verification of internal MOSFET amplifiers, and oscilloscope testing of 4V/5V RCA channels.
+                            </p>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="relative p-7 rounded-2xl bg-navy-800 border border-navy-700 hover:border-sky-400/50 transition group">
+                            <span class="text-5xl font-black text-navy-700 group-hover:text-blue-600/40 transition absolute top-4 right-5">02</span>
+                            <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mb-6 shadow-lg shadow-blue-600/30">
+                                <i class="fa-solid fa-display"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Display &amp; Touch Calibration</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Zero-dead-pixel screen verification, anti-glare optical polishing, and multi-point capacitive digitizer calibration across every corner.
+                            </p>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="relative p-7 rounded-2xl bg-navy-800 border border-navy-700 hover:border-sky-400/50 transition group">
+                            <span class="text-5xl font-black text-navy-700 group-hover:text-blue-600/40 transition absolute top-4 right-5">03</span>
+                            <div class="w-14 h-14 rounded-2xl bg-blue-600 text-white flex items-center justify-center text-2xl mb-6 shadow-lg shadow-blue-600/30">
+                                <i class="fa-solid fa-sliders"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Firmware &amp; DSP Tuning</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Flashed to the latest official Alpine or Sony firmware for instant 5GHz wireless CarPlay/Android Auto pairing and factory-reset DSP profiles.
+                            </p>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="relative p-7 rounded-2xl bg-navy-800 border border-navy-700 hover:border-sky-400/50 transition group">
+                            <span class="text-5xl font-black text-navy-700 group-hover:text-blue-600/40 transition absolute top-4 right-5">04</span>
+                            <div class="w-14 h-14 rounded-2xl bg-sky-500 text-navy-950 flex items-center justify-center text-2xl mb-6 shadow-lg shadow-sky-500/30">
+                                <i class="fa-solid fa-box-archive"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Sealed Packaging</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Assembled with a fresh ISO power/speaker harness, GPS puck, external microphone, and warranty certificate inside foam-molded cartons.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. VEHICLE COMPATIBILITY & DASH FITMENT SHOWCASE -->
+            <section class="py-16 sm:py-24 bg-white border-b border-slate-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <div class="lg:col-span-5 space-y-5">
+                            <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase tracking-wider">Universal Dashboard Integration</span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 leading-tight">
+                                Engineered to Fit Indian &amp; Global Vehicles Seamlessly
+                            </h2>
+                            <p class="text-slate-600 leading-relaxed">
+                                Whether you drive a Maruti Suzuki, Hyundai, Tata, Mahindra, Honda, Toyota, Kia, or Volkswagen, our stereos integrate cleanly with your factory dashboard and OEM electronics.
+                            </p>
+                            <div class="pt-2">
+                                <button onclick="navigateTo('contact')" class="px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-blue-700 text-white font-bold text-sm transition inline-flex items-center gap-2">
+                                    <span>Verify Your Car Fitment</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-600/40 transition">
+                                <div class="w-11 h-11 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-lg mb-4">
+                                    <i class="fa-solid fa-tablet-screen-button"></i>
+                                </div>
+                                <h3 class="text-lg font-bold text-navy-900">Single-DIN Floating Chassis</h3>
+                                <p class="text-sm text-slate-600 mt-2">
+                                    Alpine iLX-F509 (9") and iLX-F511 (11") mount inside standard 1-DIN or 2-DIN dash cavities while hovering a large adjustable touchscreen cleanly in front.
+                                </p>
+                            </div>
+
+                            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-600/40 transition">
+                                <div class="w-11 h-11 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-lg mb-4">
+                                    <i class="fa-solid fa-square"></i>
+                                </div>
+                                <h3 class="text-lg font-bold text-navy-900">Double-DIN Flush Standard</h3>
+                                <p class="text-sm text-slate-600 mt-2">
+                                    Alpine iLX-507, iLX-W650, and Sony XAV-AX6000 / AX5500 sit completely flush inside standard 2-DIN fascia frames for an OEM factory appearance.
+                                </p>
+                            </div>
+
+                            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-600/40 transition">
+                                <div class="w-11 h-11 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-lg mb-4">
+                                    <i class="fa-solid fa-dharmachakra"></i>
+                                </div>
+                                <h3 class="text-lg font-bold text-navy-900">Steering Wheel Control Retention</h3>
+                                <p class="text-sm text-slate-600 mt-2">
+                                    Built-in programmable resistive SWC inputs and iDatalink Maestro support keep your factory volume, track, and voice-assistant buttons active.
+                                </p>
+                            </div>
+
+                            <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-600/40 transition">
+                                <div class="w-11 h-11 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-lg mb-4">
+                                    <i class="fa-solid fa-camera-retro"></i>
+                                </div>
+                                <h3 class="text-lg font-bold text-navy-900">Backup &amp; Front Camera Integration</h3>
+                                <p class="text-sm text-slate-600 mt-2">
+                                    Instant reverse-gear trigger switching with adjustable parking guidelines for both aftermarket HD cameras and factory OEM rear cameras.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. FEATURED INSTALLATION & SETUP GUIDES PREVIEW -->
+            <section class="py-16 sm:py-24 bg-slate-50">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                        <div>
+                            <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">DIY &amp; Installer Resources</span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Installation &amp; Setup Guides</h2>
+                            <p class="text-slate-600 mt-2">Step-by-step wiring, mounting, and DSP tuning sheets prepared by our Delhi car audio specialists.</p>
+                        </div>
+                        <button onclick="navigateTo('guides')" class="px-5 py-3 rounded-xl bg-navy-900 hover:bg-blue-700 text-white text-sm font-semibold transition shrink-0">
+                            View All Guides <i class="fa-solid fa-arrow-right ml-1.5"></i>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <article class="rounded-2xl border border-slate-200 bg-white p-6 hover:shadow-lg transition flex flex-col justify-between">
+                            <div>
+                                <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl mb-4">
+                                    <i class="fa-solid fa-ruler-combined"></i>
+                                </div>
+                                <span class="text-xs font-bold text-blue-700 uppercase">Fitment Guide</span>
+                                <h3 class="text-xl font-bold text-navy-900 mt-1 mb-2">Single-DIN Chassis vs. Floating Halo9/Halo11</h3>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    Learn how Alpine iLX-F509 and iLX-F511 mount into standard 1-DIN/2-DIN dashboard openings while suspending a 9" or 11" adjustable screen.
+                                </p>
+                            </div>
+                            <button onclick="navigateTo('guides')" class="mt-6 text-sm font-bold text-blue-700 hover:text-navy-900 inline-flex items-center gap-1.5">
+                                Read Fitment Guide <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </button>
+                        </article>
+
+                        <article class="rounded-2xl border border-slate-200 bg-white p-6 hover:shadow-lg transition flex flex-col justify-between">
+                            <div>
+                                <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl mb-4">
+                                    <i class="fa-solid fa-network-wired"></i>
+                                </div>
+                                <span class="text-xs font-bold text-blue-700 uppercase">Wiring &amp; SWC</span>
+                                <h3 class="text-xl font-bold text-navy-900 mt-1 mb-2">ISO Color Codes &amp; Steering Control Setup</h3>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    Zero-wire-cut coupler mapping for Key1/Key2 resistive steering buttons, illumination dimming, and reverse camera trigger wires.
+                                </p>
+                            </div>
+                            <button onclick="navigateTo('guides')" class="mt-6 text-sm font-bold text-blue-700 hover:text-navy-900 inline-flex items-center gap-1.5">
+                                Read Wiring Guide <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </button>
+                        </article>
+
+                        <article class="rounded-2xl border border-slate-200 bg-white p-6 hover:shadow-lg transition flex flex-col justify-between">
+                            <div>
+                                <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center text-xl mb-4">
+                                    <i class="fa-brands fa-apple"></i>
+                                </div>
+                                <span class="text-xs font-bold text-blue-700 uppercase">Wireless &amp; DSP</span>
+                                <h3 class="text-xl font-bold text-navy-900 mt-1 mb-2">Optimizing Wireless CarPlay &amp; Sound Staging</h3>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    Best practices for GPS puck placement, microphone angle, and Sony DSO / Alpine Time Alignment calibration.
+                                </p>
+                            </div>
+                            <button onclick="navigateTo('guides')" class="mt-6 text-sm font-bold text-blue-700 hover:text-navy-900 inline-flex items-center gap-1.5">
+                                Read Setup Guide <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </button>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. CUSTOMER DRIVE STORIES / VERIFIED BUYER REVIEWS -->
+            <section class="py-16 sm:py-24 bg-white border-t border-slate-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center max-w-2xl mx-auto mb-14">
+                        <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Customer Drive Stories</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Verified Buyer Reviews Across India</h2>
+                        <p class="text-slate-600 mt-2">Real feedback from drivers who upgraded their daily commute and highway road trips.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="bg-slate-50 p-7 rounded-2xl shadow-sm border border-slate-200">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">Verified Buyer</span>
+                            </div>
+                            <p class="text-slate-700 text-sm leading-relaxed italic">
+                                "Ordered the refurbished Alpine iLX-F509 Halo9 for my Innova Crysta. Looks brand new without a single scratch on the floating display, and the 4V pre-outs woke up my component speakers immediately!"
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-bold flex items-center justify-center text-sm">RV</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-navy-900">Rohan Verma</h4>
+                                    <p class="text-xs text-slate-500">Bengaluru • Alpine iLX-F509</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 p-7 rounded-2xl shadow-sm border border-slate-200">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">Verified Buyer</span>
+                            </div>
+                            <p class="text-slate-700 text-sm leading-relaxed italic">
+                                "My Sony XAV-AX6000 arrived in Pune in 3 days packed in thick foam with the original wiring harness and mic. Wireless Android Auto connects automatically every single morning."
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-blue-700 text-white font-bold flex items-center justify-center text-sm">AK</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-navy-900">Aditya Kulkarni</h4>
+                                    <p class="text-xs text-slate-500">Pune • Sony XAV-AX6000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 p-7 rounded-2xl shadow-sm border border-slate-200">
+                            <div class="flex items-center justify-between mb-4">
+                                <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                                <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">Verified Buyer</span>
+                            </div>
+                            <p class="text-slate-700 text-sm leading-relaxed italic">
+                                "Picked up the Alpine iLX-507 for my Honda City. Wireless CarPlay connects within seconds of turning the ignition key. Genuine pricing and super helpful fitment guidance from Harsh."
+                            </p>
+                            <div class="mt-6 pt-4 border-t border-slate-200 flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center text-sm">MS</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-navy-900">Manpreet Singh</h4>
+                                    <p class="text-xs text-slate-500">Chandigarh • Alpine iLX-507</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. FREQUENTLY ASKED QUESTIONS (INTERACTIVE ACCORDION ON FRONT PAGE) -->
+            <section class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+                <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-12">
+                        <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Answers Before You Drive</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Frequently Asked Questions</h2>
+                        <p class="text-slate-600 mt-2">Everything you need to know about our certified refurbished car stereos, warranty, and vehicle compatibility.</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                                <span>What does Grade-A Certified Refurbished mean at Harsh Chauhan?</span>
+                                <i class="fa-solid fa-chevron-down text-blue-700 transition-transform rotate-180"></i>
+                            </button>
+                            <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                                Grade-A Certified units feature scratch-free capacitive displays, 100% bench-verified internal amplifiers, updated official firmware, and clean chassis housings—backed by our 12-month hardware assurance.
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                                <span>Will the Alpine iLX-F509 or iLX-F511 floating screen fit my dashboard?</span>
+                                <i class="fa-solid fa-chevron-down text-blue-700 transition-transform"></i>
+                            </button>
+                            <div class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                                Yes. Both the Halo9 (iLX-F509) and Halo11 (iLX-F511) use a compact 1-DIN rear body that mounts into virtually any vehicle using a standard 2-DIN fascia kit, while allowing height, tilt, and depth adjustments for the floating screen.
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                                <span>Are wiring harnesses, external microphones, and GPS antennas included?</span>
+                                <i class="fa-solid fa-chevron-down text-blue-700 transition-transform"></i>
+                            </button>
+                            <div class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                                Every head unit ships complete with an ISO power and speaker wiring harness, RCA pre-out loom, external noise-canceling Bluetooth microphone, GPS antenna (on wireless models), mounting brackets, and warranty invoice.
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                            <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                                <span>How fast are orders dispatched and delivered across India?</span>
+                                <i class="fa-solid fa-chevron-down text-blue-700 transition-transform"></i>
+                            </button>
+                            <div class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                                Orders are dispatched from our North East Delhi center within 24 hours after a final bench verification video check, arriving within 2 to 5 business days via insured courier.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. NEWSLETTER & FITMENT CONSULTATION CTA BANNER -->
+            <section class="py-16 sm:py-24 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="bg-navy-900 rounded-3xl overflow-hidden shadow-2xl grid grid-cols-1 lg:grid-cols-12">
+                        <div class="lg:col-span-5 p-8 sm:p-12 bg-gradient-to-br from-navy-900 via-navy-800 to-blue-950 text-white flex flex-col justify-between">
+                            <div class="space-y-6">
+                                <span class="inline-block px-3 py-1 rounded-full bg-sky-400/20 text-sky-300 text-xs font-bold uppercase">Fitment Consultation &amp; Stock Alerts</span>
+                                <h2 class="text-3xl font-extrabold leading-tight">Ask Harsh Chauhan About Car Compatibility</h2>
+                                <p class="text-slate-300 text-sm leading-relaxed">
+                                    Share your car's make, model, and year—or subscribe for newly refurbished Alpine &amp; Sony stock drops. We will confirm fascia frame requirements and steering wheel control compatibility.
+                                </p>
+
+                                <div class="space-y-4 pt-4 text-sm">
+                                    <div class="flex items-start gap-3">
+                                        <i class="fa-solid fa-user-tie text-sky-400 mt-1"></i>
+                                        <div>
+                                            <span class="block font-bold text-white">Proprietor</span>
+                                            <span class="text-slate-300">Harsh Chauhan</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <i class="fa-solid fa-location-dot text-sky-400 mt-1"></i>
+                                        <div>
+                                            <span class="block font-bold text-white">Dispatch &amp; Testing Center</span>
+                                            <span class="text-slate-300">H NO-298-F G/F, GALI NO-11, PUSHPANJALI PUBLIC SCHOOL, Tukhmir Pur, PO: Dayalpur, DIST: North East Delhi, Delhi-110094</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <i class="fa-solid fa-envelope text-sky-400 mt-1"></i>
+                                        <div>
+                                            <span class="block font-bold text-white">Direct Email</span>
+                                            <a href="mailto:harshchauhang2000@gmail.com" class="text-sky-300 hover:underline">harshchauhang2000@gmail.com</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-8 pt-6 border-t border-white/10 text-xs text-slate-400">
+                                Response time: Under 2 business hours (Mon–Sat, 10 AM – 7 PM IST)
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-7 p-8 sm:p-12 bg-white">
+                            <h3 class="text-2xl font-bold text-navy-900 mb-6">Request Fitment Advice &amp; Stock Updates</h3>
+                            <form onsubmit="handleContactSubmit(event, 'home-contact-status')" class="space-y-4">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Your Name *</label>
+                                        <input type="text" required placeholder="e.g. Rahul Sharma" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Email Address *</label>
+                                        <input type="email" required placeholder="rahul@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Car Model &amp; Year</label>
+                                        <input type="text" placeholder="e.g. Hyundai Creta 2022" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Interested Stereo</label>
+                                        <select class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm bg-white">
+                                            <option>Alpine iLX-F509 (Halo9)</option>
+                                            <option>Alpine iLX-F511 (Halo11)</option>
+                                            <option>Alpine iLX-507</option>
+                                            <option>Alpine iLX-W650</option>
+                                            <option>Sony XAV-AX6000</option>
+                                            <option>Sony XAV-AX5500</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Message / Pin Code *</label>
+                                    <textarea rows="3" required placeholder="Ask about car dashboard fitment, wiring harness, or stock alerts..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm"></textarea>
+                                </div>
+                                <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-blue-700 hover:bg-navy-900 text-white font-bold text-sm shadow-lg transition">
+                                    Submit Consultation Request <i class="fa-solid fa-paper-plane ml-1.5"></i>
+                                </button>
+                                <div id="home-contact-status" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 2: SHOP (FULL CATALOG WITH SEARCH & FILTER)          -->
+        <!-- ========================================================= -->
+        <div id="view-shop" class="page-view hidden fade-in py-12 sm:py-16 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-navy-900 rounded-3xl p-8 sm:p-10 text-white mb-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                    <div>
+                        <span class="text-sky-400 text-xs font-bold uppercase tracking-widest">Certified Refurbished Catalog</span>
+                        <h1 class="text-3xl sm:text-4xl font-extrabold mt-1">Shop Refurbished Car Stereos</h1>
+                        <p class="text-slate-300 text-sm mt-2">All units include 12-month hardware assurance, full accessory harness kit, and free insured shipping.</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+                        <div class="relative">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                            <input type="text" id="shop-search" oninput="renderShopCatalog()" placeholder="Search Alpine, Sony, Halo..." class="w-full sm:w-64 pl-10 pr-4 py-2.5 rounded-xl bg-navy-800 border border-navy-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-sky-400">
+                        </div>
+                        <select id="shop-brand-filter" onchange="renderShopCatalog()" class="px-4 py-2.5 rounded-xl bg-navy-800 border border-navy-700 text-white text-sm focus:outline-none focus:border-sky-400">
+                            <option value="all">All Brands</option>
+                            <option value="Alpine">Alpine</option>
+                            <option value="Sony">Sony</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="shop-products-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 3: PLANS (PROTECTION & INSTALLATION PLANS)           -->
+        <!-- ========================================================= -->
+        <div id="view-plans" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-14">
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Care &amp; Coverage</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Refurbished Protection &amp; Installation Plans</h1>
+                    <p class="text-slate-600 mt-3">Every stereo ships with our standard 12-month hardware assurance free of cost. Upgrade your coverage for extended highway peace of mind.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Plan 1 -->
+                    <div class="rounded-3xl border border-slate-200 p-8 bg-slate-50 flex flex-col justify-between">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-slate-200 text-slate-800 text-xs font-bold">Included Free</span>
+                            <h3 class="text-2xl font-extrabold text-navy-900 mt-4">Standard Certified Care</h3>
+                            <div class="text-3xl font-black text-navy-900 mt-3">$0 <span class="text-sm font-normal text-slate-500">/ included</span></div>
+                            <p class="text-sm text-slate-600 mt-3">Complimentary coverage included with every Alpine and Sony head unit.</p>
+                            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>12-Month Hardware &amp; Touchscreen Assurance</li>
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>40-Point Pre-Dispatch Lab Report</li>
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>7-Day Transit Damage Replacement</li>
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>Email &amp; Phone Wiring Support</li>
+                            </ul>
+                        </div>
+                        <button onclick="navigateTo('shop')" class="mt-8 w-full py-3 rounded-xl bg-navy-900 text-white font-bold text-sm hover:bg-blue-700 transition">Browse Eligible Stereos</button>
+                    </div>
+
+                    <!-- Plan 2 -->
+                    <div class="rounded-3xl border-2 border-blue-600 p-8 bg-navy-900 text-white shadow-2xl flex flex-col justify-between relative">
+                        <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-blue-600 text-white text-xs font-bold uppercase tracking-wider">Most Popular</span>
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-sky-400/20 text-sky-300 text-xs font-bold">24-Month Extended</span>
+                            <h3 class="text-2xl font-extrabold mt-4">Highway Shield Pro</h3>
+                            <div class="text-3xl font-black text-sky-400 mt-3">$29 <span class="text-sm font-normal text-slate-300">/ 2 years</span></div>
+                            <p class="text-sm text-slate-300 mt-3">Extended electronics protection including ignition voltage surge coverage.</p>
+                            <ul class="mt-6 space-y-3 text-sm text-slate-200">
+                                <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>24-Month Comprehensive Protection</li>
+                                <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>Ignition Voltage Surge &amp; IC Coverage</li>
+                                <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>Free Reverse Pickup &amp; Return Shipping</li>
+                                <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>Priority Express Replacement Unit</li>
+                            </ul>
+                        </div>
+                        <button onclick="addPlanToCart('Highway Shield Pro (Extended Plan)', 29)" class="mt-8 w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm shadow-lg transition">Add Plan to Cart</button>
+                    </div>
+
+                    <!-- Plan 3 -->
+                    <div class="rounded-3xl border border-slate-200 p-8 bg-slate-50 flex flex-col justify-between">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold">Fitment Bundle</span>
+                            <h3 class="text-2xl font-extrabold text-navy-900 mt-4">Plug &amp; Play Harness Kit</h3>
+                            <div class="text-3xl font-black text-navy-900 mt-3">$39 <span class="text-sm font-normal text-slate-500">/ one-time</span></div>
+                            <p class="text-sm text-slate-600 mt-3">Custom car-specific coupler, antenna adapter, and steering control interface.</p>
+                            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>Zero-Wire-Cut OEM Car Coupler</li>
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>FM/AM Diversity Antenna Adapter</li>
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>USB Flush-Mount Dashboard Port</li>
+                                <li><i class="fa-solid fa-check text-emerald-600 mr-2"></i>1-on-1 Video Call with Installer</li>
+                            </ul>
+                        </div>
+                        <button onclick="addPlanToCart('Plug & Play Car Harness Kit', 39)" class="mt-8 w-full py-3 rounded-xl bg-navy-900 text-white font-bold text-sm hover:bg-blue-700 transition">Add Kit to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 4: CHANNELS (AUDIO & CONNECTIVITY ARCHITECTURE)      -->
+        <!-- ========================================================= -->
+        <div id="view-channels" class="page-view hidden fade-in py-12 sm:py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-12">
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Multi-Channel Audio &amp; Media</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Audio Channels &amp; Connectivity Standards</h1>
+                    <p class="text-slate-600 mt-3">Every refurbished Alpine and Sony receiver in our lineup supports multi-channel preamp expansion, lossless codecs, and seamless smartphone channels.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-sliders"></i></div>
+                        <h3 class="text-lg font-bold text-navy-900">6-Channel 4V/5V Pre-Outs</h3>
+                        <p class="text-sm text-slate-600 mt-2">Dedicated Front (L/R), Rear (L/R), and Subwoofer RCA channels with independent crossover slopes and time alignment.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-wifi"></i></div>
+                        <h3 class="text-lg font-bold text-navy-900">5GHz Wireless CarPlay &amp; Android Auto</h3>
+                        <p class="text-sm text-slate-600 mt-2">High-bandwidth wireless projection channels on iLX-F509, iLX-F511, iLX-507, and XAV-AX6000 for lossless audio and maps.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-music"></i></div>
+                        <h3 class="text-lg font-bold text-navy-900">Hi-Res FLAC / WAV / DSD Playback</h3>
+                        <p class="text-sm text-slate-600 mt-2">24-bit/192kHz DAC decoding via rear USB channels for audiophile-grade staging inside your cabin.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-video"></i></div>
+                        <h3 class="text-lg font-bold text-navy-900">HDMI &amp; Dual Camera Channels</h3>
+                        <p class="text-sm text-slate-600 mt-2">Dedicated rear-view camera trigger input plus auxiliary/front camera and HDMI media inputs on select flagship units.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-xl mb-4"><i class="fa-brands fa-bluetooth-b"></i></div>
+                        <h3 class="text-lg font-bold text-navy-900">Bluetooth 5.0 Hands-Free &amp; LDAC</h3>
+                        <p class="text-sm text-slate-600 mt-2">Crystal-clear voice calls with included external noise-canceling boom microphone and dual-phone pairing.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="w-12 h-12 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-gauge-high"></i></div>
+                        <h3 class="text-lg font-bold text-navy-900">iDatalink Maestro &amp; CAN-Bus Ready</h3>
+                        <p class="text-sm text-slate-600 mt-2">Retains factory vehicle telemetry, climate display, parking sensors, and steering wheel controls on supported cars.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 5: HOW IT WORKS (DEDICATED DETAILED VIEW)            -->
+        <!-- ========================================================= -->
+        <div id="view-how-it-works" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-14">
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">End-to-End Refurbishment &amp; Dispatch Process</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">How Harsh Chauhan Refurbishes &amp; Delivers</h1>
+                    <p class="text-slate-600 mt-3">Every stereo passes through a strict 4-stage engineering and logistics pipeline before reaching your car.</p>
+                </div>
+
+                <div class="space-y-8">
+                    <div class="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row gap-6 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-navy-900 text-white font-black text-xl flex items-center justify-center shrink-0">1</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy-900">Intake &amp; Cosmetic Restoration</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">We source open-box showroom displays, corporate fleet upgrades, and verified trade-in Alpine &amp; Sony units. Chassis frames are ultrasonic-cleaned, cooling fans replaced if needed, and capacitive screens optically inspected.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row gap-6 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-700 text-white font-black text-xl flex items-center justify-center shrink-0">2</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy-900">40-Point Audio &amp; Wireless Stress Test</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">At our North East Delhi lab, each head unit undergoes a 4-hour thermal burn-in test checking 4x50W/55W amplifier output, RCA pre-out voltage, GPS lock speed, Bluetooth call clarity, and wireless CarPlay/Android Auto stability.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row gap-6 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-sky-600 text-white font-black text-xl flex items-center justify-center shrink-0">3</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy-900">Firmware Tuning &amp; Kit Assembly</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">We update the firmware, reset all DSP channels, and pack the head unit with a brand-new ISO power/speaker harness, external microphone, GPS antenna (where applicable), mounting screws, and your 12-month warranty invoice.</p>
+                        </div>
+                    </div>
+                    <div class="p-6 sm:p-8 rounded-2xl bg-blue-50 border border-blue-200 flex flex-col sm:flex-row gap-6 items-start">
+                        <div class="w-14 h-14 rounded-2xl bg-blue-700 text-white font-black text-xl flex items-center justify-center shrink-0">4</div>
+                        <div>
+                            <h3 class="text-xl font-bold text-navy-900">Sealed Packaging &amp; Insured Doorstep Delivery</h3>
+                            <p class="text-slate-700 text-sm mt-2 leading-relaxed">Each stereo is sealed in custom shock-absorbing foam cartons and dispatched via insured express courier directly to your delivery address.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <button onclick="navigateTo('shop')" class="px-8 py-4 rounded-xl bg-blue-700 hover:bg-navy-900 text-white font-bold shadow-lg transition">Explore Certified Stereos Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 6: HELP CENTER (FAQ ACCORDION)                       -->
+        <!-- ========================================================= -->
+        <div id="view-help-center" class="page-view hidden fade-in py-12 sm:py-20 bg-slate-50">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Support &amp; FAQs</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Help Center</h1>
+                    <p class="text-slate-600 mt-2">Answers to common questions about refurbished grading, warranty claims, shipping, and installation.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                            <span>What does "Grade-A Certified Refurbished" mean?</span>
+                            <i class="fa-solid fa-chevron-down text-blue-700 transition-transform rotate-180"></i>
+                        </button>
+                        <div class="px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Grade-A units have zero screen scratches, 100% functional touch digitizers, factory-spec internal amplifiers, and clean chassis cosmetics. They include a 12-month hardware assurance from Harsh Chauhan.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                            <span>How are orders processed and shipped?</span>
+                            <i class="fa-solid fa-chevron-down text-blue-700 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Add your desired stereo to the cart, proceed to the Checkout page, fill in your shipping address, and confirm your order. Our Delhi team verifies your car model, performs a final bench check, and dispatches via insured courier within 24 hours.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                            <span>Will Alpine iLX-F509 or iLX-F511 fit my car dashboard?</span>
+                            <i class="fa-solid fa-chevron-down text-blue-700 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Yes! Both the Alpine Halo9 (iLX-F509) and Halo11 (iLX-F511) use a compact 1-DIN rear chassis that fits almost any Indian car with a standard 2-DIN fascia frame, suspending the 9-inch or 11-inch floating display cleanly in front of the dash.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                            <span>What accessories are included inside the box?</span>
+                            <i class="fa-solid fa-chevron-down text-blue-700 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Every unit includes the main head unit, display screen (for Halo models), ISO power &amp; speaker wiring harness, pre-out RCA pigtail, external Bluetooth microphone, GPS antenna (on wireless models), mounting brackets, and warranty invoice.
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between font-bold text-navy-900 hover:bg-slate-50 transition">
+                            <span>How do I claim warranty or contact support?</span>
+                            <i class="fa-solid fa-chevron-down text-blue-700 transition-transform"></i>
+                        </button>
+                        <div class="hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed">
+                            Email us anytime at <strong>harshchauhang2000@gmail.com</strong> with your Order ID or visit our center at H NO-298-F G/F, GALI NO-11, PUSHPANJALI PUBLIC SCHOOL, Tukhmir Pur, PO: Dayalpur, North East Delhi, Delhi-110094.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 7: GUIDES (FULL INSTALLATION & WIRING GUIDES)        -->
+        <!-- ========================================================= -->
+        <div id="view-guides" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-12">
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Technical Knowledge Base</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Car Stereo Installation &amp; Tuning Guides</h1>
+                    <p class="text-slate-600 mt-2">Detailed reference sheets prepared by Harsh Chauhan's audio technicians.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-7 rounded-2xl border border-slate-200 bg-slate-50">
+                        <span class="px-2.5 py-1 rounded bg-blue-700 text-white text-xs font-bold">Guide 01</span>
+                        <h3 class="text-xl font-bold text-navy-900 mt-3">Standard ISO Wiring Color Reference</h3>
+                        <p class="text-sm text-slate-600 mt-2 mb-4">Never cut factory car wires—always connect our included ISO harness to a vehicle-specific reverse coupler:</p>
+                        <ul class="space-y-2 text-xs font-mono bg-navy-900 text-slate-200 p-4 rounded-xl">
+                            <li><span class="text-amber-400">YELLOW:</span> +12V Constant Battery Memory</li>
+                            <li><span class="text-rose-400">RED:</span> +12V Switched Ignition (ACC)</li>
+                            <li><span class="text-slate-400">BLACK:</span> Chassis Ground (-12V)</li>
+                            <li><span class="text-sky-400">BLUE/WHITE:</span> Remote Amplifier Turn-On</li>
+                            <li><span class="text-purple-400">PURPLE/WHITE:</span> Reverse Gear +12V Camera Trigger</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-7 rounded-2xl border border-slate-200 bg-slate-50">
+                        <span class="px-2.5 py-1 rounded bg-blue-700 text-white text-xs font-bold">Guide 02</span>
+                        <h3 class="text-xl font-bold text-navy-900 mt-3">Alpine Halo9 &amp; Halo11 Screen Adjustment</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Both the <strong>Alpine iLX-F509</strong> and <strong>iLX-F511</strong> offer 4-way mechanical adjustment before locking the rear hex bolts:
+                        </p>
+                        <ul class="mt-4 space-y-2 text-sm text-slate-700">
+                            <li><strong>Vertical Height:</strong> +30mm up to -30mm to clear AC vents or hazard buttons.</li>
+                            <li><strong>Tilt Angle:</strong> +45° to -20° anti-glare angle tuning toward the driver.</li>
+                            <li><strong>Depth Offset:</strong> 20mm forward/backward slide for recessed dashboards.</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-7 rounded-2xl border border-slate-200 bg-slate-50">
+                        <span class="px-2.5 py-1 rounded bg-blue-700 text-white text-xs font-bold">Guide 03</span>
+                        <h3 class="text-xl font-bold text-navy-900 mt-3">Sony XAV-AX6000 &amp; AX5500 Sound Stage Tuning</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Unlock clean bass and vocal imaging using Sony's built-in DSP:
+                        </p>
+                        <ul class="mt-4 space-y-2 text-sm text-slate-700">
+                            <li><strong>DSO (Dynamic Stage Organizer):</strong> Set to <em>Medium</em> to raise door-speaker vocals to dashboard height.</li>
+                            <li><strong>14-Band / 10-Band EQ:</strong> Cut 250Hz by -2dB to remove door panel muddiness.</li>
+                            <li><strong>Crossover:</strong> Set High-Pass Filter (HPF) to 80Hz when running a trunk subwoofer.</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-7 rounded-2xl border border-slate-200 bg-slate-50">
+                        <span class="px-2.5 py-1 rounded bg-blue-700 text-white text-xs font-bold">Guide 04</span>
+                        <h3 class="text-xl font-bold text-navy-900 mt-3">Microphone &amp; GPS Antenna Placement</h3>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Proper sensor placement ensures wireless CarPlay works reliably without GPS drift:
+                        </p>
+                        <ul class="mt-4 space-y-2 text-sm text-slate-700">
+                            <li><strong>GPS Puck:</strong> Mount on the top-left corner of the dashboard with clear sky view through the windshield (never under metal).</li>
+                            <li><strong>Bluetooth Mic:</strong> Clip onto the top of the A-pillar trim or sun-visor edge aimed toward the driver.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 8: ACCOUNT (LOGIN / REGISTER & ORDER TRACKING)       -->
+        <!-- ========================================================= -->
+        <div id="view-account" class="page-view hidden fade-in py-12 sm:py-20 bg-slate-50">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Sign In / Register Box -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-200">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-sky-400 flex items-center justify-center text-lg"><i class="fa-solid fa-user-shield"></i></div>
+                            <div>
+                                <h2 class="text-2xl font-extrabold text-navy-900">Customer Account</h2>
+                                <p class="text-xs text-slate-500">Manage orders &amp; warranty certificates</p>
+                            </div>
+                        </div>
+
+                        <form onsubmit="handleAccountLogin(event)" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Email Address</label>
+                                <input type="email" id="acc-email" required placeholder="customer@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Password</label>
+                                <input type="password" required placeholder="••••••••" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                            </div>
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-blue-700 hover:bg-navy-900 text-white font-bold text-sm transition">Sign In to Dashboard</button>
+                        </form>
+                        <div id="account-status" class="hidden mt-4 p-3.5 rounded-xl bg-blue-50 border border-blue-200 text-blue-900 text-sm"></div>
+                    </div>
+
+                    <!-- Live Order Lookup -->
+                    <div class="bg-navy-900 text-white p-8 rounded-3xl shadow-xl flex flex-col justify-between">
+                        <div>
+                            <span class="px-3 py-1 rounded-full bg-sky-400/20 text-sky-300 text-xs font-bold uppercase">Live Shipment Status</span>
+                            <h2 class="text-2xl font-extrabold mt-3">Track Your Order</h2>
+                            <p class="text-sm text-slate-300 mt-2">Enter your Order ID (generated after completing checkout) to check lab verification and courier dispatch status.</p>
+
+                            <div class="mt-6 space-y-3">
+                                <input type="text" id="track-order-input" placeholder="e.g. HC-ORD-8492" class="w-full px-4 py-3 rounded-xl bg-navy-800 border border-navy-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-sky-400">
+                                <button onclick="trackOrder()" class="w-full py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-navy-950 font-bold text-sm transition">Check Shipment Status</button>
+                            </div>
+
+                            <div id="track-order-result" class="mt-5 hidden p-4 rounded-2xl bg-navy-800 border border-navy-700 text-sm"></div>
+                        </div>
+
+                        <div id="recent-orders-box" class="mt-8 pt-6 border-t border-navy-800">
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Recent Session Orders</h4>
+                            <div id="session-orders-list" class="text-xs text-slate-300">No orders placed in this session yet.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 9: DEDICATED CHECKOUT PAGE (ONLY PLACE WITH COD)     -->
+        <!-- ========================================================= -->
+        <div id="view-checkout" class="page-view hidden fade-in py-12 sm:py-16 bg-slate-50">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <button onclick="navigateTo('shop')" class="text-sm font-bold text-blue-700 hover:text-navy-900 inline-flex items-center gap-1.5 mb-2">
+                            <i class="fa-solid fa-arrow-left text-xs"></i> Back to Catalog
+                        </button>
+                        <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Secure Order Checkout</h1>
+                        <p class="text-sm text-slate-600 mt-1">Complete your shipping address and confirm your payment method below.</p>
+                    </div>
+                </div>
+
+                <!-- Checkout Form Grid -->
+                <div id="checkout-main-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <!-- Left: Shipping & Payment Form -->
+                    <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm">
+                        <form onsubmit="submitOrder(event)" class="space-y-6">
+                            <div>
+                                <h2 class="text-lg font-extrabold text-navy-900 border-b border-slate-100 pb-3 mb-4">1. Shipping &amp; Contact Information</h2>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Full Name *</label>
+                                        <input type="text" id="chk-name" required placeholder="Enter receiver full name" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Mobile Number *</label>
+                                        <input type="tel" id="chk-phone" required placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Email Address *</label>
+                                        <input type="email" id="chk-email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Delivery Pincode *</label>
+                                        <input type="text" id="chk-pincode" required placeholder="e.g. 110094" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                    </div>
+                                </div>
+
+                                <div class="mt-4">
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">City &amp; State *</label>
+                                    <input type="text" id="chk-city" required placeholder="e.g. North East Delhi, Delhi" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                </div>
+
+                                <div class="mt-4">
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Complete Street Address *</label>
+                                    <textarea id="chk-address" rows="2" required placeholder="House/Flat No., Street, Landmark..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm"></textarea>
+                                </div>
+
+                                <div class="mt-4">
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Vehicle Make &amp; Model (Optional for harness check)</label>
+                                    <input type="text" id="chk-car" placeholder="e.g. Maruti Swift / Hyundai Creta" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <!-- 2. Payment Method Section (ONLY PLACE WITH COD) -->
+                            <div>
+                                <h2 class="text-lg font-extrabold text-navy-900 border-b border-slate-100 pb-3 mb-4">2. Payment Method</h2>
+                                <label class="flex items-start gap-4 p-4 rounded-2xl border-2 border-blue-600 bg-blue-50/60 cursor-pointer">
+                                    <input type="radio" name="payment_method" value="Cash on Delivery (COD)" checked class="mt-1 w-4 h-4 text-blue-600">
+                                    <div class="flex-grow">
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-extrabold text-navy-900 text-base">Cash on Delivery (COD)</span>
+                                            <span class="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[11px] font-bold">Available</span>
+                                        </div>
+                                        <p class="text-xs text-slate-600 mt-1">
+                                            Pay in cash directly at your doorstep when your certified car stereo parcel is delivered. No advance online payment required.
+                                        </p>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <button type="submit" id="place-order-btn" class="w-full py-4 rounded-xl bg-blue-700 hover:bg-navy-900 text-white font-extrabold text-base shadow-lg transition flex items-center justify-center gap-2">
+                                <span>Place Order (Cash on Delivery)</span>
+                                <i class="fa-solid fa-circle-check"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Right: Order Summary Box -->
+                    <div class="lg:col-span-5">
+                        <div class="bg-navy-900 text-white p-6 sm:p-8 rounded-3xl shadow-xl sticky top-28 space-y-6">
+                            <h2 class="text-xl font-extrabold border-b border-navy-800 pb-4">Order Summary</h2>
+                            <div id="checkout-summary-items" class="space-y-3 max-h-72 overflow-y-auto pr-1">
+                                <!-- Populated via JS -->
+                            </div>
+                            <div class="pt-4 border-t border-navy-800 space-y-2.5 text-sm">
+                                <div class="flex justify-between text-slate-300">
+                                    <span>Subtotal</span>
+                                    <span id="chk-subtotal" class="font-bold text-white">$0</span>
+                                </div>
+                                <div class="flex justify-between text-slate-300">
+                                    <span>Insured Express Shipping</span>
+                                    <span class="font-bold text-emerald-400">FREE</span>
+                                </div>
+                                <div class="flex justify-between text-slate-300">
+                                    <span>Selected Payment</span>
+                                    <span class="font-bold text-sky-400">Cash on Delivery (COD)</span>
+                                </div>
+                                <div class="flex justify-between text-xl font-black text-white pt-3 border-t border-navy-800">
+                                    <span>Total Payable</span>
+                                    <span id="chk-total" class="text-sky-400">$0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Confirmation Receipt View -->
+                <div id="checkout-confirmation-view" class="hidden max-w-2xl mx-auto bg-white p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-xl text-center space-y-6">
+                    <div class="w-20 h-20 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-4xl mx-auto">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <div>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider">Order Confirmed</span>
+                        <h2 class="text-3xl font-extrabold text-navy-900 mt-3">Thank You for Your Order!</h2>
+                        <p class="text-sm text-slate-600 mt-2">
+                            Your refurbished stereo is queued for final 40-point bench verification at Harsh Chauhan's North East Delhi facility.
+                        </p>
+                    </div>
+                    <div id="checkout-receipt-box" class="text-left bg-slate-50 p-6 rounded-2xl border border-slate-200 text-sm space-y-2.5">
+                        <!-- Populated via JS -->
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+                        <button onclick="navigateTo('home')" class="px-7 py-3.5 rounded-xl bg-navy-900 hover:bg-blue-700 text-white font-bold text-sm transition">Return to Front Page</button>
+                        <button onclick="navigateTo('account')" class="px-7 py-3.5 rounded-xl border border-slate-300 hover:bg-slate-100 text-navy-900 font-bold text-sm transition">Track Order Status</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 10: CONTACT PAGE                                     -->
+        <!-- ========================================================= -->
+        <div id="view-contact" class="page-view hidden fade-in py-12 sm:py-20 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Get in Touch</span>
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Contact Harsh Chauhan</h1>
+                    <p class="text-slate-600 mt-2">Questions about Alpine or Sony refurbished head units, dashboard fitment, or bulk workshop orders? Reach out directly.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="bg-navy-900 text-white p-8 rounded-3xl space-y-6">
+                        <h3 class="text-xl font-bold border-b border-navy-800 pb-4">Business &amp; Registered Office</h3>
+                        <div class="space-y-4 text-sm">
+                            <div>
+                                <span class="text-xs uppercase font-bold text-sky-400 block">Owner / Contact Name</span>
+                                <p class="font-semibold text-base mt-0.5">Harsh Chauhan</p>
+                            </div>
+                            <div>
+                                <span class="text-xs uppercase font-bold text-sky-400 block">Address</span>
+                                <p class="text-slate-300 leading-relaxed mt-0.5">
+                                    H NO-298-F G/F, GALI NO-11, PUSHPANJALI PUBLIC SCHOOL, Tukhmir Pur, PO: Dayalpur, DIST: North East Delhi, Delhi-110094
+                                </p>
+                            </div>
+                            <div>
+                                <span class="text-xs uppercase font-bold text-sky-400 block">Email Address</span>
+                                <a href="mailto:harshchauhang2000@gmail.com" class="text-white hover:text-sky-400 font-medium underline mt-0.5 inline-block">harshchauhang2000@gmail.com</a>
+                            </div>
+                            <div>
+                                <span class="text-xs uppercase font-bold text-sky-400 block">Dispatch Coverage</span>
+                                <p class="text-emerald-400 font-semibold mt-0.5"><i class="fa-solid fa-circle-check mr-1.5"></i>Insured Express Delivery Across India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-2 bg-white p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-sm">
+                        <h3 class="text-2xl font-bold text-navy-900 mb-6">Send Us a Message</h3>
+                        <form onsubmit="handleContactSubmit(event, 'page-contact-status')" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Full Name *</label>
+                                    <input type="text" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Email Address *</label>
+                                    <input type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Phone / WhatsApp Number *</label>
+                                    <input type="tel" required placeholder="+91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Subject</label>
+                                    <select class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm bg-white">
+                                        <option>Product Availability &amp; Pricing</option>
+                                        <option>Car Compatibility &amp; Wiring</option>
+                                        <option>Shipping &amp; Delivery Timeline</option>
+                                        <option>Warranty &amp; Support</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-slate-600 mb-1.5">Your Message *</label>
+                                <textarea rows="4" required placeholder="Write your query in detail..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-blue-600 outline-none text-sm"></textarea>
+                            </div>
+                            <button type="submit" class="px-8 py-3.5 rounded-xl bg-blue-700 hover:bg-navy-900 text-white font-bold text-sm shadow-lg transition">Send Message</button>
+                            <div id="page-contact-status" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 11: FOOTER LEGAL & INFO PAGES                        -->
+        <!-- ========================================================= -->
+        <!-- ABOUT -->
+        <div id="view-about" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Our Story &amp; Mission</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900">About Harsh Chauhan Car Audio</h1>
+                <p class="text-slate-600 leading-relaxed">
+                    Founded by <strong>Harsh Chauhan</strong> and operating out of North East Delhi, we specialize in bringing flagship automotive infotainment systems—such as the Alpine Halo series and Sony XAV digital media receivers—within reach of everyday Indian drivers.
+                </p>
+                <p class="text-slate-600 leading-relaxed">
+                    New flagship car stereos with wireless Apple CarPlay, Android Auto, and Hi-Res DACs often carry steep retail prices. By rigorously testing, certifying, and refurbishing genuine Alpine and Sony units, we deliver showroom-grade sound and display quality at up to 40% lower cost, backed by a 12-month hardware assurance and insured nationwide delivery.
+                </p>
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-sm text-slate-700 space-y-1">
+                    <p><strong>Proprietor:</strong> Harsh Chauhan</p>
+                    <p><strong>Registered Address:</strong> H NO-298-F G/F, GALI NO-11, PUSHPANJALI PUBLIC SCHOOL, Tukhmir Pur, PO: Dayalpur, DIST: North East Delhi, Delhi-110094</p>
+                    <p><strong>Official Email:</strong> harshchauhang2000@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRIVACY & POLICY -->
+        <div id="view-privacy" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Data Protection</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Privacy &amp; Policy</h1>
+                <p class="text-sm text-slate-500">Last Updated: 2026 • Operated by Harsh Chauhan</p>
+                <div class="space-y-4 text-slate-600 text-sm leading-relaxed">
+                    <h3 class="text-lg font-bold text-navy-900">1. Information We Collect</h3>
+                    <p>When you browse our store, submit an inquiry, or place an order, we collect your name, phone number, email address, and shipping address strictly to fulfill and deliver your car stereo order.</p>
+                    <h3 class="text-lg font-bold text-navy-900">2. How We Use Your Information</h3>
+                    <p>Your contact and address details are shared only with our authorized logistics partners to complete insured dispatch and provide warranty support. We never sell or rent customer data to third parties.</p>
+                    <h3 class="text-lg font-bold text-navy-900">3. Contact for Privacy Queries</h3>
+                    <p>For data access or deletion requests, write to <strong>harshchauhang2000@gmail.com</strong> or mail us at H NO-298-F G/F, GALI NO-11, PUSHPANJALI PUBLIC SCHOOL, Tukhmir Pur, PO: Dayalpur, DIST: North East Delhi, Delhi-110094.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRIVACY & POLICY -->
+        <div id="view-privacy" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Data Protection</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Privacy &amp; Policy</h1>
+                <p class="text-sm text-slate-500">Last Updated: 2026 • Operated by Harsh Chauhan</p>
+                <div class="space-y-4 text-slate-600 text-sm leading-relaxed">
+                    <h3 class="text-lg font-bold text-navy-900">1. Information We Collect</h3>
+                    <p>When you browse our store, submit an inquiry, or place an order, we collect your name, phone number, email address, and shipping address strictly to fulfill and deliver your car stereo order.</p>
+                    <h3 class="text-lg font-bold text-navy-900">2. How We Use Your Information</h3>
+                    <p>Your contact and address details are shared only with our authorized logistics partners to complete insured dispatch and provide warranty support. We never sell or rent customer data to third parties.</p>
+                    <h3 class="text-lg font-bold text-navy-900">3. Contact for Privacy Queries</h3>
+                    <p>For data access or deletion requests, write to <strong>harsh123@gmail.com</strong> or mail us at H NO-298-F G/F, GALI NO-11, PUSHPANJALI PUBLIC SCHOOL, Tukhmir Pur, PO: Dayalpur, DIST: North East Delhi, Delhi-110094.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TERMS & CONDITIONS -->
+        <div id="view-terms" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Customer Agreement</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Terms &amp; Conditions</h1>
+                <div class="space-y-4 text-slate-600 text-sm leading-relaxed">
+                    <h3 class="text-lg font-bold text-navy-900">1. Refurbished Product Condition</h3>
+                    <p>All car stereos sold on this platform are certified refurbished units tested for full electrical, audio, and touchscreen functionality. Minor hairline marks on rear metal chassis housings do not affect front-panel appearance or performance.</p>
+                    <h3 class="text-lg font-bold text-navy-900">2. Order Fulfillment &amp; Delivery</h3>
+                    <p>Customers agree to provide accurate shipping details and remain available at the provided address to receive the insured parcel.</p>
+                    <h3 class="text-lg font-bold text-navy-900">3. Warranty &amp; Installation</h3>
+                    <p>Each stereo includes a 12-month hardware assurance against manufacturing/component defects. Assurance does not cover physical screen breakage after delivery, water ingress, or damage caused by improper reverse-polarity wiring during installation. Professional installation is recommended.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- DISCLAIMER -->
+        <div id="view-disclaimer" class="page-view hidden fade-in py-12 sm:py-20 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Legal Notice</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Disclaimer</h1>
+                <div class="space-y-4 text-slate-600 text-sm leading-relaxed">
+                    <p><strong>Trademark Notice:</strong> Alpine, iLX-F509, iLX-F511, iLX-507, iLX-W650, Sony, XAV-AX6000, XAV-AX5500, Apple CarPlay, and Android Auto are registered trademarks of their respective manufacturers. Harsh Chauhan is an independent seller and refurbisher of genuine pre-owned/refurbished automotive audio hardware and is not an authorized factory franchisee unless explicitly stated.</p>
+                    <p><strong>Road Safety Disclaimer:</strong> Drivers must obey all local traffic regulations. Video playback features (where supported via HDMI/USB) are intended solely for use while the vehicle is parked with the parking brake engaged.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- FOOTER (DARK BLUE & WHITE THEME + REQUIRED DETAILS)       -->
+    <!-- ========================================================= -->
+    <footer class="bg-navy-950 text-slate-300 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+                <!-- Column 1: Brand & Address -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-wave-square"></i>
+                        </div>
+                        <div>
+                            <span class="block text-lg font-extrabold text-white tracking-tight">HARSH CHAUHAN</span>
+                            <span class="block text-[11px] font-semibold tracking-widest text-sky-400 uppercase">Premium Refurbished Car Stereos</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Premium refurbished car stereos for your next drive. Lab-certified Alpine &amp; Sony head units delivered across India with 12-month hardware assurance.
+                    </p>
+                    <div class="pt-2 space-y-2 text-xs sm:text-sm text-slate-300">
+                        <p><strong class="text-white">Name:</strong> Harsh Chauhan</p>
+                        <p><strong class="text-white">Address:</strong> H NO-298-F G/F, GALI NO-11, PUSHPANJALI PUBLIC SCHOOL, Tukhmir Pur, PO: Dayalpur, DIST: North East Delhi, Delhi-110094</p>
+                        <p><strong class="text-white">Email:</strong> <a href="mailto:harshchauhang2000@gmail.com" class="text-sky-400 hover:underline">harshchauhang2000@gmail.com</a></p>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Navigation -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Store &amp; Support</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><button onclick="navigateTo('home')" class="hover:text-sky-400 transition">Home</button></li>
+                        <li><button onclick="navigateTo('shop')" class="hover:text-sky-400 transition">Shop Refurbished Stereos</button></li>
+                        <li><button onclick="navigateTo('plans')" class="hover:text-sky-400 transition">Protection Plans</button></li>
+                        <li><button onclick="navigateTo('channels')" class="hover:text-sky-400 transition">Channels &amp; Connectivity</button></li>
+                        <li><button onclick="navigateTo('how-it-works')" class="hover:text-sky-400 transition">How It Works</button></li>
+                        <li><button onclick="navigateTo('guides')" class="hover:text-sky-400 transition">Installation Guides</button></li>
+                        <li><button onclick="navigateTo('help-center')" class="hover:text-sky-400 transition">Help Center</button></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Footer Menu (About, Privacy & Policy, Terms & Conditions, Disclaimer) -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Policies &amp; Information</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><button onclick="navigateTo('about')" class="hover:text-sky-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-sky-400"></i>About</button></li>
+                        <li><button onclick="navigateTo('privacy')" class="hover:text-sky-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-sky-400"></i>Privacy &amp; Policy</button></li>
+                        <li><button onclick="navigateTo('terms')" class="hover:text-sky-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-sky-400"></i>Terms &amp; Conditions</button></li>
+                        <li><button onclick="navigateTo('disclaimer')" class="hover:text-sky-400 transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-[10px] text-sky-400"></i>Disclaimer</button></li>
+                    </ul>
+
+                    <!-- Quality Assurance Badge -->
+                    <div class="pt-4">
+                        <span class="block text-xs uppercase tracking-wider text-slate-400 mb-2">Quality &amp; Dispatch Standard</span>
+                        <div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-navy-900 border border-sky-500/40 text-sky-400 font-bold text-sm">
+                            <i class="fa-solid fa-shield-halved text-lg"></i>
+                            <span>40-Point Certified &amp; Insured Delivery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-6 border-t border-navy-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+                <p>&copy; 2026 Harsh Chauhan. All Rights Reserved. Premium Refurbished Car Stereos.</p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <button onclick="navigateTo('about')" class="hover:text-white">About</button>
+                    <span>•</span>
+                    <button onclick="navigateTo('privacy')" class="hover:text-white">Privacy &amp; Policy</button>
+                    <span>•</span>
+                    <button onclick="navigateTo('terms')" class="hover:text-white">Terms &amp; Conditions</button>
+                    <span>•</span>
+                    <button onclick="navigateTo('disclaimer')" class="hover:text-white">Disclaimer</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- SLIDE-OVER SHOPPING CART DRAWER (NO COD WORDING HERE)     -->
+    <!-- ========================================================= -->
+    <div id="cart-overlay" onclick="toggleCart(false)" class="fixed inset-0 bg-navy-950/70 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Cart Header -->
+        <div class="px-6 py-5 bg-navy-900 text-white flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-cart-shopping text-sky-400"></i>
+                <h2 class="text-lg font-extrabold">Your Shopping Cart</h2>
+            </div>
+            <button onclick="toggleCart(false)" class="w-9 h-9 rounded-lg bg-navy-800 hover:bg-navy-700 flex items-center justify-center text-slate-300 hover:text-white">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Cart Items List -->
+        <div id="cart-items-container" class="flex-grow overflow-y-auto p-6 space-y-4">
+            <!-- Populated dynamically -->
+        </div>
+
+        <!-- Cart Footer & Checkout Trigger -->
+        <div class="p-6 bg-slate-50 border-t border-slate-200 space-y-4">
+            <div class="flex items-center justify-between text-sm text-slate-600">
+                <span>Shipping (Insured Courier)</span>
+                <span class="font-bold text-emerald-600">FREE</span>
+            </div>
+            <div class="flex items-center justify-between text-lg font-extrabold text-navy-900 pt-2 border-t border-slate-200">
+                <span>Order Total</span>
+                <span id="cart-subtotal">$0</span>
+            </div>
+            <button id="proceed-checkout-btn" onclick="goToCheckoutPage()" disabled class="w-full py-4 rounded-xl bg-blue-700 hover:bg-navy-900 disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                <span>Proceed to Checkout</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- ========================================================= -->
+    <!-- PRODUCT QUICK VIEW MODAL (NO COD WORDING HERE)            -->
+    <!-- ========================================================= -->
+    <div id="quickview-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200 fade-in">
+            <div class="px-6 py-4 bg-navy-900 text-white flex items-center justify-between">
+                <span id="qv-brand" class="text-xs font-bold uppercase tracking-widest text-sky-400">Brand</span>
+                <button onclick="closeQuickView()" class="w-8 h-8 rounded-lg bg-navy-800 hover:bg-navy-700 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="qv-body" class="p-6 sm:p-8">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Banner -->
+    <div id="toast-banner" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-navy-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-sky-400/40 flex items-center gap-3 text-sm font-medium">
+        <i class="fa-solid fa-circle-check text-sky-400 text-lg"></i>
+        <span id="toast-message">Item added to cart</span>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT APPLICATION LOGIC                              -->
+    <!-- ========================================================= -->
+    <script>
+        // 1. PRODUCT CATALOG DATA (Exact 6 Requested Models)
+        const PRODUCTS = [
+            {
+                id: 'alpine-ilx-f509',
+                name: 'Alpine iLX-F509',
+                subtitle: 'Halo9 9-inch Hi-Res Digital Multimedia Receiver',
+                brand: 'Alpine',
+                grade: 'Grade-A+ Certified',
+                price: 849,
+                mrp: 1199,
+                screen: '9-Inch WXGA Floating HD Display',
+                connectivity: 'Wireless Apple CarPlay & Wired Android Auto',
+                audio: 'Hi-Res Audio (192kHz/24-bit), 4V Pre-Outs, 13-Band Parametric EQ',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvrh3tez06NoVa_v0lTPXi9ay4cUzYTDHfRnR0B_z1rQ&s=10',
+                description: 'The legendary Alpine Halo9 iLX-F509 features an edge-to-edge 9-inch WXGA high-resolution floating touchscreen mounted on a universal 1-DIN chassis. Lab-tested for zero-lag wireless CarPlay and audiophile 4V preamp clarity.'
+            },
+            {
+                id: 'alpine-ilx-f511',
+                name: 'Alpine iLX-F511',
+                subtitle: 'Halo11 11-inch Floating Touchscreen Multimedia Receiver',
+                brand: 'Alpine',
+                grade: 'Grade-A+ Certified',
+                price: 1099,
+                mrp: 1499,
+                screen: '11-Inch WXGA Anti-Glare Floating Display',
+                connectivity: 'Wireless Apple CarPlay, Android Auto & HDMI Input',
+                audio: 'Built-in Class-D 4x50W Amp, Hi-Res Playback, Time Correction',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdRIdfHfu12xltP-6Fcpg1dplJnFedj_MAz28REne1Zg&s=10',
+                description: 'Command your dashboard with the massive 11-inch floating display of the Alpine iLX-F511. Ideal for SUVs, sedans, and trucks, offering 4-way adjustable screen ergonomics and crisp split-screen navigation.'
+            },
+            {
+                id: 'alpine-ilx-507',
+                name: 'Alpine iLX-507',
+                subtitle: '7-inch Double-DIN Wireless Apple CarPlay & Android Auto Receiver',
+                brand: 'Alpine',
+                grade: 'Grade-A Certified',
+                price: 549,
+                mrp: 799,
+                screen: '7-Inch Double-DIN HD Capacitive Screen',
+                connectivity: 'Wireless Apple CarPlay, Wireless Android Auto & Dual USB',
+                audio: 'Hi-Res Audio Certified, 5-Channel Time Alignment, 4V Pre-Outs',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgaXt53J3pyCJh1wn2Zxaxec20ZxKyW_HKeSHWbYfgWQ&s=10',
+                description: 'Designed for flush factory-look 2-DIN dash openings, the Alpine iLX-507 packs full wireless CarPlay and Android Auto, a high-definition 1280x720 display, and an internal Class-D amplifier.'
+            },
+            {
+                id: 'alpine-ilx-w650',
+                name: 'Alpine iLX-W650',
+                subtitle: '7-inch Mech-Less Digital Multimedia Receiver',
+                brand: 'Alpine',
+                grade: 'Grade-A Certified',
+                price: 279,
+                mrp: 399,
+                screen: '7-Inch Ultra-Shallow Double-DIN Touchscreen',
+                connectivity: 'Apple CarPlay, Android Auto & Bluetooth Hands-Free',
+                audio: '9-Band Parametric EQ, 6-Channel Pre-Outs, PowerStack Ready',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjnluU6puPlO4tRjBs1N0EtdbDjJ7vjnkDB248m6PTpg&s=10',
+                description: 'Ultra-shallow 2.4-inch mounting depth makes the Alpine iLX-W650 effortless to install in tight dashboards. Features two-finger swipe gesture controls and clean 4V subwoofer outputs.'
+            },
+            {
+                id: 'sony-xav-ax6000',
+                name: 'Sony XAV-AX6000',
+                subtitle: '6.95-inch Wireless Apple CarPlay & Android Auto Media Receiver with HDMI',
+                brand: 'Sony',
+                grade: 'Grade-A+ Certified',
+                price: 449,
+                mrp: 649,
+                screen: '6.95-Inch Flush Bezel-Less Capacitive Touchscreen',
+                connectivity: 'Wireless CarPlay, Wireless Android Auto, HDMI & USB-C',
+                audio: '5V High-Voltage Pre-Outs, LDAC Bluetooth, 14-Band EQ',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScIr5Q5G6C1a6R2NZ_OD_XSfNfcssfhtWvVxI1Fcnl6g&s',
+                description: 'The Sony XAV-AX6000 combines a sleek bezel-less anti-glare display with tactile physical volume/track buttons, USB-C fast charging, HDMI input, and audiophile 5-volt pre-outs.'
+            },
+            {
+                id: 'sony-xav-ax5500',
+                name: 'Sony XAV-AX5500',
+                subtitle: '6.95-inch Capacitive Touchscreen Dual USB Media Receiver',
+                brand: 'Sony',
+                grade: 'Grade-A Certified',
+                price: 349,
+                mrp: 499,
+                screen: '6.95-Inch Sleek Flush Capacitive Display',
+                connectivity: 'Apple CarPlay, Android Auto, WebLink Cast & Dual USB',
+                audio: '4x55W Dynamic Reality Amp 2, EXTRA BASS, 10-Band EQ',
+                image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjSCQvZi2nAZkd3ryst_20obSw0pohghPhP4y_lCXXhA&s=10',
+                description: 'A proven favorite among daily commuters and sound-quality builders alike. The Sony XAV-AX5500 delivers rapid boot-up times, dual USB ports for simultaneous media and phone charging, and Dynamic Stage Organizer.'
+            }
+        ];
+
+        // Application State
+        let cart = [];
+        let sessionOrders = [];
+        let currentSlide = 0;
+        let slideInterval;
+
+        // Format Currency in USD
+        function formatUSD(amount) {
+            return '$' + Number(amount).toLocaleString('en-US', {
+                minimumFractionDigits: Number.isInteger(amount) ? 0 : 2,
+                maximumFractionDigits: 2
+            });
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+            resetSlideTimer();
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+            resetSlideTimer();
+        }
+
+        function goToSlide(index) {
+            showSlide(index);
+            resetSlideTimer();
+        }
+
+        function resetSlideTimer() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(() => showSlide(currentSlide + 1), 6000);
+        }
+
+        // 3. NAVIGATION / MULTI-PAGE VIEW ROUTER
+        function navigateTo(viewId) {
+            const views = document.querySelectorAll('.page-view');
+            views.forEach(v => v.classList.add('hidden'));
+
+            const target = document.getElementById('view-' + viewId);
+            if (target) {
+                target.classList.remove('hidden');
+            } else {
+                document.getElementById('view-home').classList.remove('hidden');
+            }
+
+            // Update active nav highlight
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.dataset.nav === viewId) {
+                    btn.classList.add('bg-navy-800', 'text-white');
+                    btn.classList.remove('text-slate-300');
+                } else {
+                    btn.classList.remove('bg-navy-800', 'text-white');
+                    btn.classList.add('text-slate-300');
+                }
+            });
+
+            if (viewId === 'shop') {
+                renderShopCatalog();
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function scrollToFeatured() {
+            navigateTo('home');
+            setTimeout(() => {
+                const el = document.getElementById('featured-devices');
+                if (el) el.scrollIntoView({ behavior: 'smooth' });
+            }, 100);
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-icon');
+            menu.classList.toggle('hidden');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        }
+
+        // 4. PRODUCT CARD GENERATOR (NO COD WORDING ANYWHERE)
+        function createProductCardHTML(product) {
+            const discount = Math.round(((product.mrp - product.price) / product.mrp) * 100);
+            return `
+                <div class="group bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <!-- Image Container -->
+                        <div class="relative h-56 bg-navy-950 overflow-hidden">
+                            <img src="${product.image}"
+                                 onerror="this.src='https://placehold.co/800x500/0A192F/FFFFFF?text=${encodeURIComponent(product.name)}'"
+                                 alt="${product.name}"
+                                 class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-navy-950/30"></div>
+                            <div class="absolute top-3.5 left-3.5 flex items-center gap-2">
+                                <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-blue-600 text-white shadow">${product.grade}</span>
+                                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-500 text-navy-950">-${discount}%</span>
+                            </div>
+                            <button onclick="openQuickView('${product.id}')" class="absolute bottom-3.5 right-3.5 px-3 py-1.5 rounded-lg bg-white/15 hover:bg-white text-white hover:text-navy-900 backdrop-blur-md text-xs font-semibold transition">
+                                <i class="fa-solid fa-eye mr-1"></i>Quick View
+                            </button>
+                            <span class="absolute bottom-3.5 left-4 text-xs font-extrabold uppercase tracking-wider text-sky-400">${product.brand}</span>
+                        </div>
+
+                        <!-- Content -->
+                        <div class="p-6">
+                            <h3 class="text-xl font-extrabold text-navy-900 group-hover:text-blue-700 transition">${product.name}</h3>
+                            <p class="text-xs text-slate-500 font-medium mt-1">${product.subtitle}</p>
+
+                            <ul class="mt-4 space-y-2 text-xs text-slate-600 border-t border-slate-100 pt-4">
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-display text-blue-600 mt-0.5"></i><span>${product.screen}</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-wifi text-blue-600 mt-0.5"></i><span>${product.connectivity}</span></li>
+                                <li class="flex items-start gap-2"><i class="fa-solid fa-volume-high text-blue-600 mt-0.5"></i><span>${product.audio}</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Footer Price & Add to Cart -->
+                    <div class="px-6 pb-6 pt-2">
+                        <div class="flex items-baseline justify-between mb-4">
+                            <div>
+                                <span class="text-2xl font-black text-navy-900">${formatUSD(product.price)}</span>
+                                <span class="text-xs text-slate-400 line-through ml-1.5">${formatUSD(product.mrp)}</span>
+                            </div>
+                            <span class="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md border border-blue-200">
+                                <i class="fa-solid fa-truck-fast mr-1"></i>Free Shipping
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-5 gap-2">
+                            <button onclick="addToCart('${product.id}')" class="col-span-4 py-3 px-4 rounded-xl bg-navy-900 hover:bg-blue-700 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                <span>Add to Cart</span>
+                            </button>
+                            <button onclick="openQuickView('${product.id}')" class="col-span-1 py-3 rounded-xl border border-slate-300 hover:border-navy-900 text-navy-900 flex items-center justify-center transition" title="Specifications">
+                                <i class="fa-solid fa-circle-info"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderFeaturedProducts(brand = 'all') {
+            const grid = document.getElementById('featured-products-grid');
+            if (!grid) return;
+            const filtered = brand === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.brand === brand);
+            grid.innerHTML = filtered.map(createProductCardHTML).join('');
+        }
+
+        function filterFeatured(brand) {
+            document.querySelectorAll('.feat-filter-btn').forEach(btn => {
+                if (btn.dataset.brand === brand) {
+                    btn.classList.remove('bg-slate-100', 'text-slate-700');
+                    btn.classList.add('bg-navy-900', 'text-white');
+                } else {
+                    btn.classList.remove('bg-navy-900', 'text-white');
+                    btn.classList.add('bg-slate-100', 'text-slate-700');
+                }
+            });
+            renderFeaturedProducts(brand);
+        }
+
+        function renderShopCatalog() {
+            const grid = document.getElementById('shop-products-grid');
+            if (!grid) return;
+            const search = (document.getElementById('shop-search')?.value || '').toLowerCase();
+            const brand = document.getElementById('shop-brand-filter')?.value || 'all';
+
+            const filtered = PRODUCTS.filter(p => {
+                const matchesBrand = brand === 'all' || p.brand === brand;
+                const matchesSearch = p.name.toLowerCase().includes(search) || p.subtitle.toLowerCase().includes(search) || p.connectivity.toLowerCase().includes(search);
+                return matchesBrand && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 bg-white rounded-2xl border border-slate-200"><p class="text-slate-500 font-medium">No refurbished stereos matched your filter criteria.</p></div>`;
+            } else {
+                grid.innerHTML = filtered.map(createProductCardHTML).join('');
+            }
+        }
+
+        // 5. QUICK VIEW MODAL (NO COD WORDING)
+        function openQuickView(productId) {
+            const p = PRODUCTS.find(item => item.id === productId);
+            if (!p) return;
+            document.getElementById('qv-brand').textContent = `${p.brand} • ${p.grade}`;
+            document.getElementById('qv-body').innerHTML = `
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+                    <img src="${p.image}" onerror="this.src='https://placehold.co/600x400/0A192F/FFFFFF?text=${encodeURIComponent(p.name)}'" alt="${p.name}" class="w-full h-52 object-cover rounded-2xl border border-slate-200">
+                    <div class="space-y-3">
+                        <h3 class="text-2xl font-extrabold text-navy-900">${p.name}</h3>
+                        <p class="text-xs font-semibold text-blue-700">${p.subtitle}</p>
+                        <p class="text-sm text-slate-600 leading-relaxed">${p.description}</p>
+                        <div class="pt-2">
+                            <span class="text-2xl font-black text-navy-900">${formatUSD(p.price)}</span>
+                            <span class="text-xs text-slate-400 line-through ml-2">${formatUSD(p.mrp)}</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 pt-5 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700">
+                    <div class="p-3 rounded-xl bg-slate-50"><strong>Display:</strong> ${p.screen}</div>
+                    <div class="p-3 rounded-xl bg-slate-50"><strong>Connectivity:</strong> ${p.connectivity}</div>
+                    <div class="p-3 rounded-xl bg-slate-50"><strong>Audio Engine:</strong> ${p.audio}</div>
+                    <div class="p-3 rounded-xl bg-blue-50 text-blue-900"><strong>Shipping &amp; Care:</strong> Free Insured Shipping • 12-Month Assurance</div>
+                </div>
+                <div class="mt-6 flex justify-end gap-3">
+                    <button onclick="closeQuickView()" class="px-5 py-3 rounded-xl border border-slate-300 text-sm font-semibold text-slate-700 hover:bg-slate-100">Close</button>
+                    <button onclick="addToCart('${p.id}'); closeQuickView();" class="px-6 py-3 rounded-xl bg-blue-700 hover:bg-navy-900 text-white text-sm font-bold shadow-md">Add to Cart</button>
+                </div>
+            `;
+            const modal = document.getElementById('quickview-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeQuickView() {
+            const modal = document.getElementById('quickview-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // 6. SHOPPING CART & CHECKOUT PAGE LOGIC
+        function addToCart(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id: product.id, name: product.name, price: product.price, brand: product.brand, qty: 1 });
+            }
+            updateCartUI();
+            showToast(`Added ${product.name} to your cart`);
+        }
+
+        function addPlanToCart(planName, price) {
+            const id = 'plan-' + planName.toLowerCase().replace(/\s+/g, '-');
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ id, name: planName, price, brand: 'Harsh Chauhan Care', qty: 1 });
+            }
+            updateCartUI();
+            toggleCart(true);
+        }
+
+        function changeQty(index, delta) {
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCartUI();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items-container');
+            const badge = document.getElementById('cart-badge');
+            const subtotalEl = document.getElementById('cart-subtotal');
+            const checkoutBtn = document.getElementById('proceed-checkout-btn');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalItems;
+            subtotalEl.textContent = formatUSD(totalAmount);
+            checkoutBtn.disabled = cart.length === 0;
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-16 space-y-3">
+                        <div class="w-16 h-16 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center text-2xl mx-auto">
+                            <i class="fa-solid fa-cart-arrow-down"></i>
+                        </div>
+                        <p class="font-bold text-navy-900">Your cart is empty</p>
+                        <p class="text-xs text-slate-500">Add a certified Alpine or Sony car stereo to proceed to checkout.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cart.map((item, idx) => `
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-3">
+                    <div>
+                        <span class="text-[10px] font-bold uppercase text-blue-700">${item.brand}</span>
+                        <h4 class="font-bold text-sm text-navy-900">${item.name}</h4>
+                        <span class="text-sm font-extrabold text-slate-800">${formatUSD(item.price * item.qty)}</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="changeQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 text-xs font-bold hover:bg-slate-100">-</button>
+                        <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+                        <button onclick="changeQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 text-xs font-bold hover:bg-slate-100">+</button>
+                        <button onclick="removeFromCart(${idx})" class="ml-1 text-slate-400 hover:text-rose-600 text-sm" title="Remove"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleCart(open) {
+            const overlay = document.getElementById('cart-overlay');
+            const drawer = document.getElementById('cart-drawer');
+            if (open) {
+                overlay.classList.remove('hidden');
+                drawer.classList.remove('translate-x-full');
+            } else {
+                overlay.classList.add('hidden');
+                drawer.classList.add('translate-x-full');
+            }
+        }
+
+        function goToCheckoutPage() {
+            if (cart.length === 0) return;
+            toggleCart(false);
+
+            const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            document.getElementById('chk-subtotal').textContent = formatUSD(totalAmount);
+            document.getElementById('chk-total').textContent = formatUSD(totalAmount);
+
+            const summaryContainer = document.getElementById('checkout-summary-items');
+            summaryContainer.innerHTML = cart.map(item => `
+                <div class="flex items-center justify-between p-3 rounded-xl bg-navy-800/80 border border-navy-700 text-sm">
+                    <div>
+                        <span class="font-bold text-white block">${item.name}</span>
+                        <span class="text-xs text-slate-400">Qty: ${item.qty}</span>
+                    </div>
+                    <span class="font-extrabold text-sky-400">${formatUSD(item.price * item.qty)}</span>
+                </div>
+            `).join('');
+
+            document.getElementById('checkout-main-grid').classList.remove('hidden');
+            document.getElementById('checkout-confirmation-view').classList.add('hidden');
+
+            navigateTo('checkout');
+        }
+
+        function submitOrder(event) {
+            event.preventDefault();
+            const name = document.getElementById('chk-name').value.trim();
+            const phone = document.getElementById('chk-phone').value.trim();
+            const email = document.getElementById('chk-email').value.trim();
+            const city = document.getElementById('chk-city').value.trim();
+            const pincode = document.getElementById('chk-pincode').value.trim();
+            const address = document.getElementById('chk-address').value.trim();
+            const carModel = document.getElementById('chk-car').value.trim();
+            const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            const orderId = 'HC-ORD-' + Math.floor(1000 + Math.random() * 9000);
+
+            const orderSummary = {
+                orderId,
+                name,
+                phone,
+                email,
+                city,
+                pincode,
+                address,
+                carModel,
+                total: totalAmount,
+                items: cart.map(i => `${i.name} (x${i.qty})`).join(', ')
+            };
+            sessionOrders.push(orderSummary);
+            updateSessionOrdersList();
+
+            document.getElementById('checkout-receipt-box').innerHTML = `
+                <p><strong>Order ID:</strong> <span class="text-blue-700 font-mono font-bold">${orderId}</span></p>
+                <p><strong>Customer:</strong> ${name} (${phone})</p>
+                <p><strong>Email:</strong> ${email}</p>
+                <p><strong>Shipping Address:</strong> ${address}, ${city} - ${pincode}</p>
+                ${carModel ? `<p><strong>Vehicle Model:</strong> ${carModel}</p>` : ''}
+                <p><strong>Items Ordered:</strong> ${orderSummary.items}</p>
+                <p><strong>Payment Method:</strong> Cash on Delivery (COD)</p>
+                <p><strong>Payable Amount:</strong> <span class="font-extrabold text-emerald-700">${formatUSD(totalAmount)}</span></p>
+            `;
+
+            cart = [];
+            updateCartUI();
+
+            document.getElementById('checkout-main-grid').classList.add('hidden');
+            document.getElementById('checkout-confirmation-view').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 7. ACCOUNT, FAQ & CONTACT HANDLERS
+        function handleAccountLogin(e) {
+            e.preventDefault();
+            const email = document.getElementById('acc-email').value;
+            const status = document.getElementById('account-status');
+            status.textContent = `Signed in as ${email}. Your 12-month refurbished hardware assurance profile is active.`;
+            status.classList.remove('hidden');
+        }
+
+        function trackOrder() {
+            const input = document.getElementById('track-order-input').value.trim().toUpperCase();
+            const res = document.getElementById('track-order-result');
+            res.classList.remove('hidden');
+            const found = sessionOrders.find(o => o.orderId === input);
+            if (found) {
+                res.innerHTML = `<p class="text-emerald-400 font-bold">Order ${found.orderId} Confirmed!</p><p class="mt-1 text-slate-200">Status: Scheduled for 40-Point Lab Verification & Dispatch to ${found.city} (${found.pincode}).</p>`;
+            } else if (input) {
+                res.innerHTML = `<p class="text-sky-400 font-bold">Order ${input}</p><p class="mt-1 text-slate-300">In Transit from North East Delhi Hub via Insured Express Courier.</p>`;
+            } else {
+                res.innerHTML = `<p class="text-amber-400">Please enter a valid Order ID.</p>`;
+            }
+        }
+
+        function updateSessionOrdersList() {
+            const list = document.getElementById('session-orders-list');
+            if (!list || sessionOrders.length === 0) return;
+            list.innerHTML = sessionOrders.map(o => `
+                <div class="py-1.5 flex justify-between border-b border-navy-800">
+                    <span class="font-mono text-sky-400">${o.orderId}</span>
+                    <span>${formatUSD(o.total)}</span>
+                </div>
+            `).join('');
+        }
+
+        function toggleFaq(btn) {
+            const answer = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            answer.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        function handleContactSubmit(event, statusId) {
+            event.preventDefault();
+            const statusEl = document.getElementById(statusId);
+            statusEl.innerHTML = `<i class="fa-solid fa-circle-check mr-1.5"></i>Thank you! Your inquiry has been logged for <strong>Harsh Chauhan</strong> (harshchauhang2000@gmail.com). We will reply shortly.`;
+            statusEl.classList.remove('hidden');
+            event.target.reset();
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast-banner');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3000);
+        }
+
+        // Initialize Page
+        window.onload = function () {
+            renderFeaturedProducts('all');
+            updateCartUI();
+            resetSlideTimer();
+        };
+    </script>
+</body>
+</html>
